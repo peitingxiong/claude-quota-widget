@@ -1,0 +1,26 @@
+{
+  "language": "zh",
+  "refresh_seconds": 300,
+  "always_on_top": true,
+  "accounts": [
+    {
+      "name": "My Claude",
+      "emoji": "🐻",
+      "type": "local"
+    },
+    {
+      "name": "Second login on this PC",
+      "emoji": "🐰",
+      "type": "local",
+      "config_dir": "~/.claude-second"
+    },
+    {
+      "name": "Work server",
+      "emoji": "🧑‍💻",
+      "type": "ssh",
+      "host": "my-server",
+      "config_dir": "~/.claude",
+      "python": "python3"
+    }
+  ]
+}

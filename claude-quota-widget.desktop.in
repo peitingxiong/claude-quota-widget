@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Claude Quota Widget
+Name[zh_CN]=Claude 额度小助手
+Comment=Show Claude 5-hour and 7-day usage on the desktop
+Comment[zh_CN]=桌面显示 Claude 5 小时和 7 天额度
+Exec=/usr/bin/python3 @DEST@/claude_quota_widget.py
+Icon=face-smile
+Terminal=false
+Categories=Utility;
+X-GNOME-Autostart-Delay=20
